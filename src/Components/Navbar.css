@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.navbar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.navbar .logo{
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(196, 77, 56);
+     margin-right: auto;
+}
+
+.navbar-menu{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    font-size: 18px;
+    cursor: pointer;
+     margin-right: auto;
+}
+
+.navbar-right{
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+   
+}
+
+
+.navbar-right button{
+    font-size: 15px;
+    background-color: transparent;
+    border-radius: 20px;
+    border-color: rgb(196, 77, 56);
+    cursor: pointer;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+    border-style: none;
+
+}
+
+.navbar-right button:hover{
+    background-color: rgb(196, 77, 56);
+    color: white;
+
+}
+
+.navbar .active{
+    padding-bottom: 2px;
+    border-bottom: 2px solid black;
+}
+
+.navbar-search{
+    position: relative;
+}
+
+.navbar-search .dot{
+    position: absolute;
+    min-width: 10px;
+    min-height: 10px;
+    background-color: brown;
+    border-radius: 5px;
+    top: -8px;
+    right: -8px;
+    
+}
+
+.navbar-right .basket{
+    height: 32px;
+}
+
+.navbar-right .search{
+    height: 30px;
+}
+
+@media (max-width:900px){
+    .navbar .logo{
+        font-size: 20px;
+    }
+    .navbar-menu{
+        gap: 15px;
+        font-size: 16px;
+    }
+    .navbar-right{
+        gap: 20px;
+    }
+    .navbar-right img{
+        width: 20px;
+    }
+    .navbar-right button{
+        padding: 7px 20px;
+        font-size: 15px;
+    }
+
+}
+
+@media (max-width:750px){
+    .navbar-menu{
+       display: none;
+    }
+}
+
+/* --- Styles for Login/Logout Controls --- */
+
+.navbar-logged-in-controls {
+    display: flex;
+    align-items: center;
+    /* 🌟 ADD SPACE BETWEEN ELEMENTS 🌟 */
+    gap: 15px; 
+    margin-left: 20px;
+}
+
+.username-display {
+    font-size: 1em;
+    color: #4A4A4A;
+    font-weight: 500;
+}
+
+.profile-link-btn {
+    text-decoration: none;
+    padding: 8px 15px;
+    border: 1px solid #E0E0E0;
+    border-radius: 6px;
+    color: #333;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.profile-link-btn:hover {
+    background-color: #F0F0F0;
+    color: #FF6347;
+}
+
+.logout-btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: #FF6347;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.logout-btn:hover {
+    background-color: #E5533D;
+}
+
+.logo1 {
+  width: 100px; /* adjust width */
+  height: auto; /* maintain aspect ratio */
+}
+
