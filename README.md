@@ -1,4 +1,4 @@
-🍔 Food Delivery Application
+🍔 Food Delivery Frontend Application (HungryHub) : 
 A frontend web application for ordering food online.
 
 🚀 Features
